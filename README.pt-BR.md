@@ -1,6 +1,6 @@
 # ⚡ Previsão da Curva de Carga de Energia Elétrica (Subsistema Sudeste/Centro-Oeste)
 
-[🇺🇸 Read in English](README_EN.md)
+[🇺🇸 Read in English](README.en.md)
 
 Modelagem preditiva de séries temporais horárias aplicada ao setor elétrico brasileiro, integrando **sensibilidade termodinâmica**, **sazonalidade operacional** e **variáveis macroeconômicas** para previsão de curto prazo e projeção estratégica decenal (2026–2035).
 
