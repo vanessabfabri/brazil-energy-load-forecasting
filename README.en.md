@@ -63,6 +63,7 @@ Anchored to the 3-year consolidated baseline average (45,334 MWavg) to neutraliz
 - **Data Manipulation:** Pandas, NumPy
 - **Machine Learning:** Scikit-Learn (`HistGradientBoostingRegressor`, `RandomForestRegressor`, `LinearRegression`/`Ridge`)
 - **Data Visualization:** Matplotlib, Seaborn
+- **Source Code:** [📓 View Jupyter Notebook (Portuguese)](notebooks/electric_load_forecasting.ipynb)
 
 ---
 
