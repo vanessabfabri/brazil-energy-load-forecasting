@@ -14,11 +14,11 @@ End-to-end hourly time-series predictive modeling and 10-year strategic demand p
 ## Model Validation & Key Visuals
 To validate operational reliability, the champion model was evaluated across the entire unseen year of 2025 (tracking seasonal transitions with zero drift) as well as hourly peak intervals during critical summer heatwaves:
 
-![Model Validation 2025](images/validacao_modelo_2025.png)
+![Model Validation 2025](assets/validacao_modelo_2025.png)
 
 Long-term demand scenarios projected from 2026 to 2035 across conservative (+1.2% GDP), reference (+2.2% GDP), and optimistic (+3.2% GDP) macroeconomic trajectories:
 
-![10-Year Strategic Projection](images/projecao_decenal_2026_2035.png)
+![10-Year Strategic Projection](assets/projecao_decenal_2026_2035.png)
 
 ## Author
 **Vanessa Batista Fabri**  
