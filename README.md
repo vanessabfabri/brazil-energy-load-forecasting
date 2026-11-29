@@ -1,6 +1,6 @@
 # Electric Load Curve Forecasting & 10-Year Projection
 
-**PROJECT DETAILS:** [🇺🇸 English](README.en.md) | [🇧🇷 Português](README.pt-BR.md)
+**PROJECT DETAILS:** [🇺🇸 English](README.en.md) | [🇧🇷 Português](README.pt-BR.md) | [📓 Code / Notebook](notebooks/electric_load_forecasting.ipynb)
 
 End-to-end hourly time-series predictive modeling and 10-year strategic demand projection (2026–2035) for Brazil's Southeast/Central-West power subsystem, integrating thermodynamic sensitivity and macroeconomic indicators.
 
