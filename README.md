@@ -65,4 +65,4 @@ Ancorada na média histórica consolidada do triênio (45.334 MWmed) para neutra
 ## 👩‍💻 Autora
 **Vanessa Batista Fabri**  
 Analista de Dados | Ciência de Dados & Automação  
-[LinkedIn](linkedin.com/in/vanessafabri) | [GitHub](https://github.com/vanessabfabri)
+[LinkedIn](https://www.linkedin.com/in/vanessafabri/) | [GitHub](https://github.com/vanessabfabri)
