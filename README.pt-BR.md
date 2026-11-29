@@ -63,6 +63,7 @@ Ancorada na média histórica consolidada do triênio (45.334 MWmed) para neutra
 - **Manipulação e Análise:** Pandas, NumPy
 - **Machine Learning:** Scikit-Learn (`HistGradientBoostingRegressor`, `RandomForestRegressor`, `LinearRegression`/`Ridge`)
 - **Visualização de Dados:** Matplotlib, Seaborn
+- **Código-Fonte:** [📓 Acessar Jupyter Notebook Completo](notebooks/electric_load_forecasting.ipynb)
 
 ---
 
